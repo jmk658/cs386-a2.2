@@ -7,5 +7,5 @@
 # Maddux Houseman
 
 # Noah Valdez
-
+CS student from NAU.
 # Seamus Hamilton
